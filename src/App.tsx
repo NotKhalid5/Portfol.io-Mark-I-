@@ -34,7 +34,7 @@ function App() {
 
   return (
     <div className="App">
-      <h1>My Project Catalog</h1>
+      <h1>Khalid Enahora's Project Catalog</h1>
 
       {/* Filter Component(s) */}
       <Filter

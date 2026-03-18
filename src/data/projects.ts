@@ -11,7 +11,7 @@ export interface Project {
 
 export const projects: Project[] = [
     {
-        name: "Enginuely",
+        name: "Enginuinely",
         type: "Game Dev",
         description: "Coding a Physics Engine in Java to improve my knowledge and skills in Game Development",
         stack: ["JavaFX"],
