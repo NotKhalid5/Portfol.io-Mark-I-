@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -44,3 +45,7 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+=======
+# Portfol.io-Mark-I-
+React TypeScript portfolio with 1) showcase of resume and experience and 2) ability to filter projects by genre/ tags
+>>>>>>> e24fe62f0ee01743bf92f86f5f4fb2e11f83f416
